@@ -1,0 +1,6 @@
+psycopg[binary]==3.3.10
+requests==2.34.2
+python-dotenv==1.2.4
+dbt-core==1.12.8
+dbt-postgres==1.11.0
+pytest==9.2.0

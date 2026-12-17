@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.pbix binary
+*.png binary
+*.zip binary
+*.pdf binary
